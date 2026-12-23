@@ -1,12 +1,11 @@
 # JSONsort.
 
-
 > Sort an object or a collection of objects based on a criteria.
 
 ## Install
 
 ```bash
-$ npm install @kikobeats/jsonsort --global
+$ npm install @drylikov/jsonsort --global
 ```
 
 ## CLI
