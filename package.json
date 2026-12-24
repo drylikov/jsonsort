@@ -176,7 +176,6 @@
 
 
 
-
 {
   "name": "@drylikov/jsonsort",
   "description": "Sort a JSON object or collection of objects by a criteria path for stable, readable output.",
