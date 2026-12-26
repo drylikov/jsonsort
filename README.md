@@ -149,4 +149,4 @@ If jsonsort saves you a keystroke, **star the repo** — it helps other people f
 
 ## License
 
-MIT © [Denis Rylikov](https://github.com/drylikov) — see [LICENSE](LICENSE).
+[MIT](./LICENSE) © [Denis Rylikov](https://github.com/drylikov)
