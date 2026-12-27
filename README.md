@@ -1,6 +1,4 @@
-<div align="center">
-
-# jsonsort
+# JSONsort
 
 **Sort a JSON object or a collection of objects by a criteria — straight from your terminal.**
 
@@ -10,7 +8,6 @@
 
 One command. No config. Pipes in, pipes out.
 
-</div>
 
 ---
 
