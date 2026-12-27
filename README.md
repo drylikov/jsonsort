@@ -4,11 +4,9 @@
 
 **Sort a JSON object or a collection of objects by a criteria — straight from your terminal.**
 
-[![npm version](https://img.shields.io/npm/v/%40drylikov%2Fjsonsort?style=flat-square)](https://www.npmjs.com/package/@drylikov/jsonsort)
-[![npm downloads](https://img.shields.io/npm/dm/%40drylikov%2Fjsonsort?style=flat-square)](https://www.npmjs.com/package/@drylikov/jsonsort)
-[![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](#contributing)
-[![stars](https://img.shields.io/github/stars/drylikov/jsonsort?style=social)](https://github.com/drylikov/jsonsort/stargazers)
+<a href="https://github.com/drylikov/jsonsort/actions/workflows/ci.yml"><img src="https://github.com/drylikov/jsonsort/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="license"></a>
+<a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
 
 One command. No config. Pipes in, pipes out.
 
