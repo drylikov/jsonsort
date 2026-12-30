@@ -1,4 +1,4 @@
-# JSONsort
+# JSON sort
 
 **Sort a JSON object or a collection of objects by a criteria — straight from your terminal.**
 
